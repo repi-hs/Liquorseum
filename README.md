@@ -4,7 +4,7 @@ React·Next.js App Router·TypeScript·PostgreSQL 기반 애플리케이션이�
 
 ## Windows 실행기
 
-다른 PC에서는 GitHub에 로그인한 상태로 비공개 저장소를 복제한다.
+이 저장소는 공개되어 있어 GitHub 로그인 없이 내려받을 수 있다. Git이 설치되어 있으면 아래 명령으로 복제한다. ZIP으로 받으려면 GitHub의 **Code → Download ZIP**을 선택하고 압축을 푼다.
 
 ```powershell
 git clone https://github.com/repi-hs/Liquorseum.git
