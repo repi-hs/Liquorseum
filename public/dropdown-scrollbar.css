@@ -1,0 +1,17 @@
+/* Serve directly because Turbopack rejects these chained pseudo-elements. */
+@media (forced-colors: none) {
+  .site-select::picker(select)::-webkit-scrollbar { width: 12px; }
+  .site-select::picker(select)::-webkit-scrollbar-button { display: none; }
+  .site-select::picker(select)::-webkit-scrollbar-track {
+    margin-block: 7px;
+    border-radius: 999px;
+    background: #f4f0eb;
+  }
+  .site-select::picker(select)::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background: #928374;
+    background-clip: padding-box;
+  }
+  .site-select::picker(select)::-webkit-scrollbar-thumb:hover { background-color: #6f5c4a; }
+}

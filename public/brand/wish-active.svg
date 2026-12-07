@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="wish-active" primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+    <!-- Tint the gray star while keeping the white tile and the label below it. -->
+    <feComponentTransfer in="SourceGraphic" x="0" y="0" width="1" height="0.75" result="tintedIcon">
+      <feFuncR type="linear" slope="0.765" intercept="0.235" />
+      <feFuncG type="linear" slope="3.353" intercept="-2.353" />
+      <feFuncB type="linear" slope="10.588" intercept="-9.588" />
+    </feComponentTransfer>
+    <feMerge>
+      <feMergeNode in="SourceGraphic" />
+      <feMergeNode in="tintedIcon" />
+    </feMerge>
+  </filter>
+</svg>

@@ -1,0 +1,14 @@
+/node_modules/
+/.next/
+/next-env.d.ts
+*.tsbuildinfo
+
+# Local database, uploads, verification artifacts and credentials
+/.data/
+.env*
+!/.env.example
+*.log
+
+.DS_Store
+Thumbs.db
+Desktop.ini

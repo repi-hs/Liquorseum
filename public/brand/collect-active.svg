@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="collect-active" primitiveUnits="objectBoundingBox" color-interpolation-filters="sRGB">
+    <!-- Map the light gray circle to lime while keeping the white checkmark and tile. -->
+    <feComponentTransfer in="SourceGraphic" x="0" y="0" width="1" height="0.75" result="tintedIcon">
+      <feFuncR type="linear" slope="5.53" intercept="-4.53" />
+      <feFuncG type="linear" slope="2.47" intercept="-1.47" />
+      <feFuncB type="linear" slope="9.82" intercept="-8.82" />
+    </feComponentTransfer>
+    <feMerge>
+      <feMergeNode in="SourceGraphic" />
+      <feMergeNode in="tintedIcon" />
+    </feMerge>
+  </filter>
+</svg>
